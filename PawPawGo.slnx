@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="VHierarchy.csproj" />
+  <Project Path="Linework.csproj" />
+  <Project Path="VInspector.csproj" />
+  <Project Path="Linework.Editor.csproj" />
+  <Project Path="Sirenix.OdinInspector.Modules.Unity.Addressables.csproj" />
+  <Project Path="VTabs.csproj" />
+  <Project Path="VFolders.csproj" />
+  <Project Path="Sirenix.OdinInspector.Modules.UnityMathematics.csproj" />
+</Solution>

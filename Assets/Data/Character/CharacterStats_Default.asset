@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca5b261fdeb8b147975b3300993e390, type: 3}
+  m_Name: CharacterStats_Default
+  m_EditorClassIdentifier: Assembly-CSharp::PawPawGo.Character.CharacterStats
+  moveSpeed: 5
+  gravity: -25
+  groundStickSpeed: -2
+  turnSpeed: 720
+  walkThreshold: 0.1
+  cameraOffset: {x: 0, y: 12, z: -8}
+  cameraSmoothTime: 0.12
+  maxHealth: 100
+  pickupRadius: 1.5
+  dropDistance: 1.2
